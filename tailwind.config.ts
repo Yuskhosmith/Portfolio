@@ -15,12 +15,15 @@ export default {
         primary: themeColor("primary"),
         secondary: themeColor("secondary"),
         accent: themeColor("accent"),
+        border: themeColor("border"),
+        "border-strong": themeColor("border-strong"),
+      },
+      boxShadow: {
+        card: "var(--shadow-card)",
+        "card-hover": "var(--shadow-card-hover)",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],
-      },
-      dropShadow: {
-        ds: "0px 8px 8px rgba(125, 126, 130, 0.25)",
       },
       margin: {
         42: "10.5rem",

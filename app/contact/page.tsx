@@ -22,7 +22,7 @@ export default function Contact() {
   return (
     <>
       <header className="space-y-2 mt-28 mb-12">
-        <h1 className="text-text font-semibold text-4xl md:text-6xl leading-normal">Contact.</h1>
+        <h1 className="text-text font-semibold text-4xl md:text-6xl leading-[1.1] tracking-[-0.035em]">Contact.</h1>
         <p className="text-accent">If you have any questions, feel free to contact me.</p>
       </header>
       <div className="grid gap-4 md:grid-cols-2">

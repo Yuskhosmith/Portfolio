@@ -4,6 +4,8 @@ export const SITE = {
   description:
     "Yusuf Opoola is a full-stack software engineer based in Nigeria, building web products with TypeScript, React, Next.js and Python/Django.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://ysk.vercel.app",
+  intro: "I build fast, accessible web products with TypeScript, React, Next.js and Python/Django.",
+  openToWork: false,
 };
 
 export const SOCIALS = {
@@ -17,33 +19,38 @@ export const SOCIALS = {
   emailAddress: "yuskhosmith1@gmail.com",
 };
 
+export type Employment = "Full-time" | "Part-time" | "Contract" | "Freelance" | "Internship";
+
 export type Experience = {
   title: string;
   company: string;
-  date: string;
-  employment?: "Part-time" | "Contract" | "Freelance";
+  start: string;
+  end: string | null;
+  employment?: Employment;
 };
 
 export const EXPERIENCE: Experience[] = [
-  { title: "Software Engineer II", company: "KPMG Nigeria", date: "Oct, 2026 - Present" },
-  { title: "Software Engineer", company: "KPMG Nigeria", date: "Sept, 2025 - Sept, 2026" },
-  {
-    title: "Software Engineer",
-    company: "SparkXplorer",
-    date: "Jan, 2025 - Sept, 2025",
-    employment: "Part-time",
-  },
-  { title: "Software Engineer", company: "Idealabs Software Limited", date: "Jun, 2025 - Aug, 2025" },
-  { title: "Software Engineer", company: "Talnts App", date: "Oct, 2024 - May, 2025" },
-  { title: "Software Engineer", company: "Eulav", date: "Feb, 2024 - Oct, 2024" },
-  { title: "Full Stack Web and Python Instructor", company: "New Horizons", date: "Jan, 2024 - Oct, 2024" },
-  { title: "Full Stack Engineer", company: "Talnts App", date: "Aug, 2023 - Apr, 2024" },
-  { title: "Engineering Intern", company: "Chronicles SDC", date: "Jan, 2022 - Aug, 2022" },
+  { title: "Software Engineer II", company: "KPMG Nigeria", start: "2026-10", end: null },
+  { title: "Software Engineer", company: "KPMG Nigeria", start: "2025-09", end: "2026-09" },
+  { title: "Software Engineer", company: "SparkXplorer", start: "2025-01", end: "2025-09", employment: "Part-time" },
+  { title: "Software Engineer", company: "Idealabs Software Limited", start: "2025-06", end: "2025-08" },
+  { title: "Software Engineer", company: "Talnts App", start: "2024-10", end: "2025-05" },
+  { title: "Software Engineer", company: "Eulav", start: "2024-02", end: "2024-10" },
+  { title: "Full Stack Web and Python Instructor", company: "New Horizons", start: "2024-01", end: "2024-10" },
+  { title: "Full Stack Engineer", company: "Talnts App", start: "2023-08", end: "2024-04" },
+  { title: "Engineering Intern", company: "Chronicles SDC", start: "2022-01", end: "2022-08" },
 ];
 
-export const EDUCATION = [
-  { school: "MIVA Open University", course: "Masters in Information Technology - AI", date: "Sept, 2026 - Aug, 2027" },
-  { school: "Lagos State University", course: "Bsc. Computer Science", date: "Sept, 2018 - May, 2023" },
+export type Education = {
+  school: string;
+  course: string;
+  start: string;
+  end: string | null;
+};
+
+export const EDUCATION: Education[] = [
+  { school: "MIVA Open University", course: "Masters in Information Technology - AI", start: "2026-09", end: "2027-08" },
+  { school: "Lagos State University", course: "BSc. Computer Science", start: "2018-09", end: "2023-05" },
 ];
 
 export type Project = {

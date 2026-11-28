@@ -9,7 +9,7 @@ export default function About() {
   return (
     <>
       <header className="space-y-2 mt-28 mb-12">
-        <h1 className="text-text font-semibold text-4xl md:text-6xl leading-normal">About.</h1>
+        <h1 className="text-text font-semibold text-4xl md:text-6xl leading-[1.1] tracking-[-0.035em]">About.</h1>
         <p className="flex flex-col md:flex-row md:justify-between text-accent">
           <span>Verily, I shall find a suitable tagline.</span>
           <span>Last updated: 27-12-23</span>

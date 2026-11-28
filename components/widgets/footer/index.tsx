@@ -8,7 +8,7 @@ const socials = [
 ];
 
 const Footer = () => (
-  <footer className="mt-24 border-t border-accent/20">
+  <footer className="mt-24 border-t border-border">
     <div className="mx-auto max-w-[1024px] w-11/12 py-8 flex flex-col-reverse gap-6 md:flex-row md:items-center md:justify-between text-sm text-accent">
       <div className="space-y-1 text-center md:text-left">
         <p>

@@ -29,14 +29,14 @@ const Nav = () => {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 py-4 w-full border-b transition-colors duration-300",
         isScrolled
-          ? "bg-background/70 backdrop-blur-md border-accent/20 shadow-lg"
+          ? "bg-background/70 backdrop-blur-md border-border"
           : "bg-transparent border-transparent",
       )}
     >
       <div className="mx-auto flex w-fit items-center gap-2">
         <nav
           aria-label="Main"
-          className="bg-secondary rounded-full p-1 flex text-text justify-center w-fit text-xs md:text-sm"
+          className="bg-secondary border border-border shadow-card rounded-full p-1 flex justify-center w-fit text-xs md:text-sm"
         >
           {links.map((link) => {
             const isActive = pathname === link.link;
@@ -47,7 +47,7 @@ const Nav = () => {
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
                   "rounded-full px-4 md:px-5 py-3 font-medium transition-colors",
-                  isActive ? "bg-background" : "hover:text-primary",
+                  isActive ? "bg-text text-background" : "text-primary hover:text-text",
                 )}
               >
                 {link.name}

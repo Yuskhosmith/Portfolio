@@ -21,22 +21,22 @@ export default async function OpengraphImage() {
           alignItems: "center",
           justifyContent: "space-between",
           padding: "80px",
-          background: "#020303",
-          color: "#E5E5E6",
+          background: "#0A0A0A",
+          color: "#EDEDED",
           fontFamily: "sans-serif",
         }}
       >
         <div style={{ display: "flex", flexDirection: "column", gap: 24, maxWidth: 680 }}>
-          <div style={{ fontSize: 36, color: "#7D7E82" }}>{`Hi, I am ${SITE.name}`}</div>
+          <div style={{ fontSize: 36, color: "#808080" }}>{`Hi, I am ${SITE.name}`}</div>
           <div style={{ fontSize: 80, fontWeight: 700, lineHeight: 1.1 }}>Full-stack web developer</div>
-          <div style={{ fontSize: 28, color: "#A3A3A3" }}>TypeScript · React · Next.js · Python · Django</div>
+          <div style={{ fontSize: 28, color: "#A1A1A1" }}>TypeScript · React · Next.js · Python · Django</div>
         </div>
         <img
           src={headshotSrc}
           width={300}
           height={300}
           alt=""
-          style={{ objectFit: "cover", borderRadius: 24, border: "2px solid #19191A" }}
+          style={{ objectFit: "cover", borderRadius: 24, border: "2px solid #262626" }}
         />
       </div>
     ),

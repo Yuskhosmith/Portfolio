@@ -14,7 +14,7 @@ export default function Work() {
   return (
     <>
       <header className="space-y-2 mt-28 mb-12">
-        <h1 className="text-text font-semibold text-4xl md:text-6xl leading-normal">Work.</h1>
+        <h1 className="text-text font-semibold text-4xl md:text-6xl leading-[1.1] tracking-[-0.035em]">Work.</h1>
         <p className="text-accent">Check out the projects I worked on!</p>
       </header>
       {PROJECTS.map((item, index) => (
@@ -26,11 +26,11 @@ export default function Work() {
         >
           <div className="space-y-4 text-accent">
             {item.tag && (
-              <span className="bg-blue-600/10 block w-max text-sm rounded-lg px-4 text-blue-500 py-1.5">
+              <span className="inline-flex w-max items-center rounded-full border border-border bg-secondary px-3 py-1 text-xs font-medium text-primary">
                 {item.tag}
               </span>
             )}
-            <h2 id={`project-${index}`} className="text-4xl text-text font-bold">{item.name}</h2>
+            <h2 id={`project-${index}`} className="text-4xl text-text font-bold tracking-[-0.025em]">{item.name}</h2>
             <p>{item.tagline}</p>
             <div className="flex flex-wrap gap-2">
               {item.link && (
@@ -56,7 +56,7 @@ export default function Work() {
               height={750}
               sizes="(min-width: 768px) 50vw, 100vw"
               draggable={false}
-              className="object-cover w-full h-auto rounded-md border border-white/10"
+              className="object-cover w-full h-auto rounded-[14px] border border-border"
             />
           </figure>
         </section>

@@ -29,7 +29,7 @@ const ThemeToggle = () => {
       onClick={toggle}
       aria-label={label}
       title={label}
-      className="grid place-items-center h-10 w-10 rounded-full bg-secondary text-text transition hover:bg-background"
+      className="grid place-items-center h-10 w-10 rounded-full border border-border bg-secondary text-primary shadow-card transition hover:text-text hover:border-border-strong"
     >
       {theme === null ? null : theme === "light" ? <MoonIcon className="h-5 w-5" /> : <SunIcon className="h-5 w-5" />}
     </button>

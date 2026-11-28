@@ -31,7 +31,7 @@ export default function Contact() {
         ))}
       </div>
       <div className="mt-8 md:mb-[122px] flex flex-wrap items-center gap-3 text-accent">
-        <span>Prefer to copy my email?</span>
+        <span>Prefer to copy my email address?</span>
         <CopyEmail email={SOCIALS.emailAddress} />
       </div>
     </>

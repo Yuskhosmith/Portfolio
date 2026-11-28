@@ -17,9 +17,14 @@ const CopyEmail = ({ email }: { email: string }) => {
   };
 
   return (
-    <button type="button" onClick={copy} className="btn">
+    <button
+      type="button"
+      onClick={copy}
+      className="btn"
+      aria-label={copied ? "Email address copied" : "Copy email address"}
+    >
+      <span>{copied ? "Copied" : "Copy"}</span>
       {copied ? <CheckIcon /> : <CopyIcon />}
-      <span>{copied ? "Copied!" : email}</span>
       <span className="sr-only" aria-live="polite">
         {copied ? "Email address copied to clipboard" : ""}
       </span>

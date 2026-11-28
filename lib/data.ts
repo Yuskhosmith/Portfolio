@@ -14,7 +14,7 @@ export const SITE = {
 export const SOCIALS = {
   github: "https://github.com/Yuskhosmith",
   resume:
-    "https://docs.google.com/document/d/1skm0BlSu-vGC1zhvTgqwwZ24VZ8fuX8QXNQLPGnj68E/edit?usp=drivesdk",
+    "https://docs.google.com/document/d/1skm0BlSu-vGC1zhvTgqwwZ24VZ8fuX8QXNQLPGnj68E/view",
   x: "https://x.com/yuskhosmith",
   linkedin: "https://www.linkedin.com/in/yusufopoola/",
   instagram: "https://www.instagram.com/yuskhosmith/",

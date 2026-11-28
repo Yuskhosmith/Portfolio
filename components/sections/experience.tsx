@@ -8,7 +8,7 @@ const Experience = () => (
       <ul className="mt-4 grid gap-2">
         {EXPERIENCE.map((e) => (
           <li key={`${e.company}-${e.date}`}>
-            <Card title={e.company} tagline={e.title} date={e.date} />
+            <Card title={e.company} tagline={e.title} date={e.date} badge={e.employment} />
           </li>
         ))}
       </ul>

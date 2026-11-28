@@ -3,18 +3,13 @@ export const SITE = {
   title: "Yusuf Opoola — Software Engineer",
   description:
     "Yusuf Opoola is a full-stack software engineer based in Nigeria, building web products with TypeScript, React, Next.js and Python/Django.",
-  // Set NEXT_PUBLIC_SITE_URL to your custom domain; falls back to Vercel's production URL.
-  url:
-    process.env.NEXT_PUBLIC_SITE_URL ??
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL
-      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "http://localhost:3000"),
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://ysk.vercel.app",
 };
 
 export const SOCIALS = {
   github: "https://github.com/Yuskhosmith",
   resume:
-    "https://docs.google.com/document/d/1skm0BlSu-vGC1zhvTgqwwZ24VZ8fuX8QXNQLPGnj68E/view",
+    "https://docs.google.com/document/d/1H2EzsVcUzNEt71f-AK2BwAulovOM5Fh_XYabMyvR-Ro/edit?usp=sharing",
   x: "https://x.com/yuskhosmith",
   linkedin: "https://www.linkedin.com/in/yusufopoola/",
   instagram: "https://www.instagram.com/yuskhosmith/",
@@ -22,8 +17,24 @@ export const SOCIALS = {
   emailAddress: "yuskhosmith1@gmail.com",
 };
 
-export const EXPERIENCE = [
-  { title: "Software Engineer", company: "Talnts App", date: "Oct, 2024 - Present" },
+export type Experience = {
+  title: string;
+  company: string;
+  date: string;
+  employment?: "Part-time" | "Contract" | "Freelance";
+};
+
+export const EXPERIENCE: Experience[] = [
+  { title: "Software Engineer II", company: "KPMG Nigeria", date: "Oct, 2026 - Present" },
+  { title: "Software Engineer", company: "KPMG Nigeria", date: "Sept, 2025 - Sept, 2026" },
+  {
+    title: "Software Engineer",
+    company: "SparkXplorer",
+    date: "Jan, 2025 - Sept, 2025",
+    employment: "Part-time",
+  },
+  { title: "Software Engineer", company: "Idealabs Software Limited", date: "Jun, 2025 - Aug, 2025" },
+  { title: "Software Engineer", company: "Talnts App", date: "Oct, 2024 - May, 2025" },
   { title: "Software Engineer", company: "Eulav", date: "Feb, 2024 - Oct, 2024" },
   { title: "Full Stack Web and Python Instructor", company: "New Horizons", date: "Jan, 2024 - Oct, 2024" },
   { title: "Full Stack Engineer", company: "Talnts App", date: "Aug, 2023 - Apr, 2024" },
@@ -31,7 +42,8 @@ export const EXPERIENCE = [
 ];
 
 export const EDUCATION = [
-  { school: "Lagos State University", course: "Bsc. Computer Science", date: "2018-2023" },
+  { school: "MIVA Open University", course: "Masters in Information Technology - AI", date: "Sept, 2026 - Aug, 2027" },
+  { school: "Lagos State University", course: "Bsc. Computer Science", date: "Sept, 2018 - May, 2023" },
 ];
 
 export type Project = {
@@ -91,7 +103,6 @@ export const PROJECTS: Project[] = [
 
 export type Tech = { name: string; src?: string; icon?: "github"; invertOnDark?: boolean };
 
-// Logos are self-hosted in /public/tech (originally from devicon.dev).
 const tech = (file: string) => `/tech/${file}.svg`;
 
 export const TECHNOLOGIES: { name: string; items: Tech[] }[] = [

@@ -31,7 +31,6 @@ const ThemeToggle = () => {
       title={label}
       className="grid place-items-center h-10 w-10 rounded-full bg-secondary text-text transition hover:bg-background"
     >
-      {/* Render nothing until mounted to avoid a server/client mismatch. */}
       {theme === null ? null : theme === "light" ? <MoonIcon className="h-5 w-5" /> : <SunIcon className="h-5 w-5" />}
     </button>
   );

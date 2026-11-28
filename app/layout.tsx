@@ -70,7 +70,6 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
       </head>
-      {/* Extensions like Grammarly inject attributes on <body> before hydration. */}
       <body id="top" suppressHydrationWarning>
         <a
           href="#main"

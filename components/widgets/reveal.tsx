@@ -3,11 +3,6 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
-/**
- * Fades in every element marked with `data-reveal` as it scrolls into view.
- * Content stays visible without JS, and the CSS skips the motion when the
- * visitor prefers reduced motion.
- */
 const Reveal = () => {
   const pathname = usePathname();
 

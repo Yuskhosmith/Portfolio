@@ -1,7 +1,5 @@
 import type { Config } from "tailwindcss";
 
-// Colours are CSS variables (RGB channels) so they can switch with the theme
-// while keeping Tailwind opacity modifiers like `bg-secondary/50`.
 const themeColor = (name: string) => `rgb(var(--color-${name}) / <alpha-value>)`;
 
 export default {

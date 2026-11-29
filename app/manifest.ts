@@ -1,14 +1,15 @@
+import { SITE } from "@/lib/data";
 import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Yuskhosmith's Portfolio",
+    name: "The YSK Dispatch — Yusuf Opoola",
     short_name: "YSK",
-    description: "Bringing Ideas to life, pixel by pixel, code by code 💡",
+    description: SITE.description,
     start_url: "/",
     display: "standalone",
-    background_color: "#0A0A0A",
-    theme_color: "#0A0A0A",
+    background_color: "#F3EEE3",
+    theme_color: "#F3EEE3",
     icons: [
       {
         src: "/favicon.ico",

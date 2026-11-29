@@ -2,12 +2,12 @@ import type { Employment, Experience } from "@/lib/data";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-const toIndex = (ym: string) => {
+export const toIndex = (ym: string) => {
   const [y, m] = ym.split("-").map(Number);
   return y * 12 + (m - 1);
 };
 
-const nowIndex = () => {
+export const nowIndex = () => {
   const d = new Date();
   return d.getFullYear() * 12 + d.getMonth();
 };
